@@ -1,0 +1,38 @@
+PCS = [
+    {
+        "name": "Офисный ПК",
+        "price_rub": 35_000,
+        "cpu": "AMD Ryzen 5 5600G",
+        "ram_gb": 8,
+        "gpu": "AMD Radeon Graphics (встроенная)",
+        "vram_gb": 0,
+        "ssd_gb": 512,
+    },
+    {
+        "name": "Офисный ПК с 16 ГБ ОЗУ",
+        "price_rub": 45_000,
+        "cpu": "AMD Ryzen 5 5600G",
+        "ram_gb": 16,
+        "gpu": "AMD Radeon Graphics (встроенная)",
+        "vram_gb": 0,
+        "ssd_gb": 1_000,
+    },
+    {
+        "name": "ПК для монтажа HD",
+        "price_rub": 75_000,
+        "cpu": "Intel Core i5-12400F",
+        "ram_gb": 16,
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "vram_gb": 8,
+        "ssd_gb": 1_000,
+    },
+    {
+        "name": "ПК для монтажа 4K",
+        "price_rub": 110_000,
+        "cpu": "AMD Ryzen 7 7700",
+        "ram_gb": 32,
+        "gpu": "NVIDIA GeForce RTX 4070",
+        "vram_gb": 12,
+        "ssd_gb": 2_000,
+    },
+]
